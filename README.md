@@ -10,7 +10,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=SANANAZ00&color=blueviolet&style=flat-square&label=Profile+Views)
 [![GitHub followers](https://img.shields.io/github/followers/SANANAZ00?label=Followers&style=flat-square&color=blueviolet)](https://github.com/SANANAZ00)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sana-naz-a955a127b)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://https://www.linkedin.com/in/sana-naz-84601b364)
 
 </div>
 
@@ -133,7 +133,7 @@ class SanaNaz:
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sana%20Naz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sana-naz-a955a127b)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sana%20Naz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://https://www.linkedin.com/in/sana-naz-84601b364)
 [![GitHub](https://img.shields.io/badge/GitHub-SANANAZ00-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SANANAZ00)
 
 </div>
